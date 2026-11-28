@@ -1,7 +1,7 @@
 # llmsearch Mobile
 
 React Native (Expo) app for [llmsearch](https://github.com/DimNt3000/llmsearch), a
-search engine built from scratch in Python with Claude layered on top. From the
+search engine built from scratch in Python with an LLM layered on top. From the
 phone you can search your own index, ask questions that are answered with
 citations, search the live web, and crawl new sites into the index. The index
 and the model stay on your computer: the app talks to `llmsearch serve` over the
@@ -46,7 +46,7 @@ It needs `llmsearch serve` running on a computer on the same network.
  │ typed API client       │ ──────────────▶ │  token check, validation    │
  │ connection state       │  Bearer token   │  shared service layer       │
  │ SecureStore (token)    │ ◀────────────── │  SQLite index · BM25        │
- └────────────────────────┘  local network  │  Claude · DuckDuckGo        │
+ └────────────────────────┘  local network  │  LLM · DuckDuckGo           │
                                             └─────────────────────────────┘
 ```
 
@@ -84,8 +84,8 @@ documented in the
      Token:    (a random 24-character token)
    ```
 
-   Asking and summarizing need Claude on the computer, through an
-   `ANTHROPIC_API_KEY` or a signed-in Claude Code CLI. Search, web search, and
+   Asking and summarizing need an LLM on the computer, through an
+   `ANTHROPIC_API_KEY` or a signed-in LLM CLI. Search, web search, and
    crawling work without it.
 
 2. On the phone, install the APK from the releases page, or run the app from

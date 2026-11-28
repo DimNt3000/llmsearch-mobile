@@ -11,7 +11,7 @@ export interface Stats {
   chunks: number;
   unique_terms: number;
   by_source: Record<string, number>;
-  backend: 'api' | 'claude-cli' | 'off';
+  backend: 'api' | 'cli' | 'off';
   model: string | null;
   llm_available: boolean;
   version: string;

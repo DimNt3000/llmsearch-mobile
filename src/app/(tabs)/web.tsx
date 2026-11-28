@@ -99,7 +99,7 @@ export default function WebScreen() {
         </View>
         <Text style={s.hint}>
           {llm
-            ? 'Answer reads the top pages, or a site you name such as sport24.gr, live, and has Claude answer from them, with sources.'
+            ? 'Answer reads the top pages, or a site you name such as sport24.gr, live, and has the LLM answer from them, with sources.'
             : 'Answer needs an LLM backend on the server; Search works without one.'}
         </Text>
       </View>
@@ -129,7 +129,7 @@ export default function WebScreen() {
             <Waiting
               label="Reading the web"
               elapsedMs={elapsed}
-              hint="Your computer fetches up to three result pages, then Claude answers from them. This can take a minute."
+              hint="Your computer fetches up to three result pages, then the LLM answers from them. This can take a minute."
               onCancel={answer.cancel}
             />
           ) : null}

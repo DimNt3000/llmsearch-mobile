@@ -114,7 +114,7 @@ export default function SearchScreen() {
           <Waiting
             label="Searching with the model"
             elapsedMs={searchElapsed}
-            hint="Query expansion and reranking ask Claude on your computer, which takes a few seconds."
+            hint="Query expansion and reranking ask the LLM on your computer, which takes a few seconds."
             onCancel={search.cancel}
           />
         ) : (

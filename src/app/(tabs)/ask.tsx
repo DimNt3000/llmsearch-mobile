@@ -124,7 +124,7 @@ export default function AskScreen() {
         <Banner
           kind="notice"
           title="No LLM on the server"
-          message="Asking needs Claude on your computer: an ANTHROPIC_API_KEY or a signed-in claude CLI. Search still works."
+          message="Asking needs an LLM on your computer: an API key or a signed-in LLM CLI. Search still works."
         />
       ) : null}
 
@@ -132,7 +132,7 @@ export default function AskScreen() {
         <Waiting
           label="Thinking"
           elapsedMs={elapsed}
-          hint="Claude writes the answer on your computer from the best matching passages. This usually takes 10 to 60 seconds."
+          hint="The LLM writes the answer on your computer from the best matching passages. This usually takes 10 to 60 seconds."
           onCancel={ask.cancel}
         />
       ) : null}

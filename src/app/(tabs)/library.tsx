@@ -233,7 +233,7 @@ export default function LibraryScreen() {
             <View style={[s.dot, { backgroundColor: stats.llm_available ? c.online : c.offline }]} />
             <Text style={s.meta}>
               {stats.llm_available
-                ? `LLM: ${stats.backend === 'api' ? 'Anthropic API' : 'claude CLI'} · ${stats.model}`
+                ? `LLM: ${stats.backend === 'api' ? 'API' : 'CLI'} · ${stats.model}`
                 : 'No LLM configured on the server'}
             </Text>
           </View>
